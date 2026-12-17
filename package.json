@@ -8,11 +8,11 @@
     "build": "vite build",
     "preview": "vite preview",
     "start": "node server.js",
-    "start:preview": "vite preview --host 0.0.0.0 --port 8080",
+    "start:preview": "vite preview --port 8080",
     "deploy": "npm run build && firebase deploy",
     "deploy:do": "npm run build"
   },
   "devDependencies": {
-    "vite": "^4.5.0"
+    "vite": "^6.4.6"
   }
 }

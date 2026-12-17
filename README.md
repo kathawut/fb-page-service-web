@@ -35,6 +35,12 @@ npm run dev
 
 Visit `http://localhost:5173` to see your Privacy Policy page.
 
+The dev and preview servers bind to `127.0.0.1` only by default, so they are not reachable from other machines. To expose them on your LAN (e.g. to test on a phone), opt in explicitly:
+
+```bash
+VITE_DEV_HOST=true npm run dev
+```
+
 ### Building for Production
 
 Build the project:

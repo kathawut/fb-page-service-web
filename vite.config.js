@@ -2,6 +2,9 @@ import { defineConfig } from 'vite'
 
 export default defineConfig({
   server: {
+    // Bind to loopback by default so the dev/preview server is not reachable from the network.
+    // Opt in to LAN access with: VITE_DEV_HOST=true npm run dev
+    host: process.env.VITE_DEV_HOST === 'true' ? true : '127.0.0.1',
     proxy: {
       '/api': {
         target: 'https://fb-page-service-azzre.ondigitalocean.app',
